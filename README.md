@@ -1,4 +1,4 @@
-# Hola, soy Juan 👋
+# Hola, soy Juan Raúl Chávez Paredes👋
 
 Ingeniero Industrial e Ingeniero Comercial (mención Finanzas), de la zona de Puerto Montt, Chile.
 
