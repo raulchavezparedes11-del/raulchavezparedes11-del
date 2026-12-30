@@ -1,4 +1,3 @@
-# JUAN_CHAVEZ
 # Hola, soy Juan 👋
 
 Ingeniero Industrial e Ingeniero Comercial (mención Finanzas), de la zona de Puerto Montt, Chile.
