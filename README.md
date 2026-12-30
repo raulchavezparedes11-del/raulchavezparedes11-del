@@ -8,4 +8,4 @@ Me interesa usar datos para ordenar inventarios, controlar la gestión y apoyar 
 
 
 ## Contacto
-📫 raulchavezparedes11@gmail.com· [LinkedIn](https://www.linkedin.com/in/TU-PERFIL)
+📫 raulchavezparedes11@gmail.com· [LinkedIn](https://www.linkedin.com/in/juan-chávez-1aa30824b)
